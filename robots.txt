@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://demirtasapps.com/sitemap.xml
